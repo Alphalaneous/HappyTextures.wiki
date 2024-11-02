@@ -1293,13 +1293,13 @@ Another type of action can contain actions in itself, which are activated in ord
         "actions": [
             {
                 "type": "RotateBy",
-                "easing": "ElasicIn",
+                "easing": "ElasticIn",
                 "value": 180,
                 "duration": 1
             },
             {
                 "type": "RotateBy",
-                "easing": "ElasicIn",
+                "easing": "ElasticIn",
                 "value": -180,
                 "duration": 1
             }
