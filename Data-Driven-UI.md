@@ -452,7 +452,7 @@ You can also reference the parent of a node. In the following example, the child
 
 <tr>
 <td> sprite </td>
-<td> Set the sprite of a node (Only works for CCSprite and CCMenuItemSpriteExtra). </td>
+<td> Set the sprite of a node (Only works for CCSprite and CCMenuItemSpriteExtra). You can also randomize the sprite with the random object. Randomized sprites can be handled with 2 modes: "load", which always randomizes when the sprite is created; and "session", which only randomizes it for the session. The "session" mode requires an "id" string, which can be anything, to ensure it grabs the right random sprite for the node. You can choose a path where the sprites will be picked from, or an array of sprites, or both of needed. </td>
 <td>
     
 ```json
@@ -462,7 +462,19 @@ You can also reference the parent of a node. In the following example, the child
 </td>
 
 <td>
-
+```json
+"sprite": {
+    "random": {
+        "id": "rand-ht",
+        "mode": "load",
+        "sprites": [
+            "dialogIcon_025.png",
+            "dialogIcon_018.png"
+        ],
+        "path": "test"
+    }
+}
+```
 
 </td>
 </tr>
