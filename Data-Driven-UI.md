@@ -462,6 +462,7 @@ You can also reference the parent of a node. In the following example, the child
 </td>
 
 <td>
+
 ```json
 "sprite": {
     "random": {
