@@ -796,6 +796,26 @@ You can also reference the parent of a node. In the following example, the child
 </td>
 </tr>
 
+<tr>
+<td> callback </td>
+<td> Calls a button's callback method (predefined list, see the Callbacks section) </td>
+<td>
+    
+```json
+"callback": {
+    "class": "CreatorLayer",
+    "method": "onMyLevels"
+}
+
+```
+
+</td>
+
+<td>
+
+</td>
+</tr>
+
 </table>
 
 ## Button Events
@@ -1377,3 +1397,41 @@ An example of this is:
     "easing-rate": 2
 }
 ```
+
+## Callbacks
+
+### MenuLayer
+
+- onPlay
+- onAchievements
+- onCreator
+- onDaily
+- onGarage
+- onMoreGames
+- onMyProfile
+- onOptions
+- onStats
+
+### CreatorLayer
+
+- onAdventureMap
+- onChallenge
+- onDailyLevel
+- onEventLevel
+- onFeaturedLevels
+- onGauntlets
+- onLeaderboards
+- onMapPacks
+- onMyLevels
+- onOnlineLevels
+- onPaths
+- onSavedLevels
+- onSecretVault
+- onTopLists
+- onTreasureRoom
+- onWeeklyLevel
+
+### GJGarageLayer
+
+- onShards
+- onShop
