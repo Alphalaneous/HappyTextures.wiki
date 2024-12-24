@@ -31,6 +31,7 @@ A list of modifyable colors provided are as follows:
 - list-layer-bg
 - list-cell-odd
 - list-cell-even
+- list-cell-selected
 - comment-list-outline-brown
 - comment-list-outline-blue
 
