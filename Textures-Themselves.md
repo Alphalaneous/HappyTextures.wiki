@@ -1,6 +1,8 @@
 ## Individual Texturing
 
-You've probably ran into issues where your pack breaks when a mod updates because the sprite sheet changed, this feature is for you. Happy Textures can allow for you to simply place the texture itself into the folder rather than the spritesheet with them all. Make sure the texture is named how it would be in the spritesheet, for example, if mySpriteSheet.png had a sprite inside called epicSprite.png, you'd name the file epicSprite.png (and the -hd and -uhd variants accordingly). No more spritesheets for UI textures needed anymore. Note that levels themselves use these things called BatchNodes, these require a spritesheet, so trying to replace those textures will not work. 
+You've probably ran into issues where your pack breaks when a mod updates because the sprite sheet changed, this feature is for you. Happy Textures can allow for you to simply place the texture itself into the folder rather than the spritesheet with them all. Make sure the texture is named how it would be in the spritesheet, for example, if mySpriteSheet.png had a sprite inside called epicSprite.png, you'd name the file epicSprite.png (and the -hd and -uhd variants accordingly). No more spritesheets for UI textures needed anymore. 
+
+**Note that levels themselves use these things called BatchNodes, these require a spritesheet, so trying to replace those textures will not work.**
 
 ## Replaceable Textures
 
