@@ -707,16 +707,20 @@ You can also reference the parent of a node. In the following example, the child
 
 <tr>
 <td> update-layout </td>
-<td> Set if a node should update it's parent's layout after being modified. </td>
+<td> Set if a node should update itself or parent's layout after being modified, values are "self" and "parent". </td>
 <td>
     
 ```json
-"update-layout": true
+"update-layout": "self"
 ```
 
 </td>
 
 <td>
+
+```json
+"update-layout": "parent"
+```
 
 </td>
 </tr>
