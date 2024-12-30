@@ -76,14 +76,9 @@ If you wish for your changes to occur after the scene transition has finished, p
         "attributes": {
             "actions": [
                 {
-                    "type": "Sequence",
-                    "actions": [
-                        {
-                            "type": "RotateBy",
-                            "value": 360,
-                            "duration": 0.2
-                        }
-                    ]
+                    "type": "RotateBy",
+                    "value": 360,
+                    "duration": 0.2
                 }
             ]
         }
