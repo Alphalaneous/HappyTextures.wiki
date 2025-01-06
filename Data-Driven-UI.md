@@ -113,6 +113,7 @@ If you wish to make changes under a specific condition, you can use the "if" arr
             "statement": "int(node_scale) != 1",
             "attributes" : {
                 "..."
+            }
         }
     ]
 }
