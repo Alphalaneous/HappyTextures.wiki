@@ -68,6 +68,24 @@ You can also get the parent from a child:
 }
 ```
 
+Rather than chaining parents to get to the root node, you can just use "root"
+
+```json
+{
+    "children": {
+        "node": {
+            "example-node":{
+                "root": {
+                    "attributes":{
+                        "..."
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 If you wish for your changes to occur after the scene transition has finished, put everything in an `"after-transition"` object in the json. This object will only work for layers that are children of a scene and will not work for separate node modifying. For example: 
 
 ```json
