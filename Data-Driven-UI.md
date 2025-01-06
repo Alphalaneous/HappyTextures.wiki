@@ -104,6 +104,20 @@ If you wish for your changes to occur after the scene transition has finished, p
 }
 ```
 
+If you wish to make changes under a specific condition, you can use the "if" array. This can contain a list of different statements, which are denoted by a statement string in every object. These statements are powered by **Rift** and the labels later in these docs. 
+
+```json
+{
+    "if": [
+        {
+            "statement": "int(node_scale) != 1",
+            "attributes" : {
+                "..."
+        }
+    ]
+}
+```
+
 If you wish to add new nodes, you can add "new" to the children object, this contains an array of new nodes you want to add. You must specify a "type" and "id" value to each object. The type is the type of element you want to add, and the ID is the internal name you want to give the node (in case any other packs need to grab your node or you need to reference it in the future). 
 
 ```json
