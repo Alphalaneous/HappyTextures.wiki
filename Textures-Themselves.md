@@ -4,14 +4,6 @@ You've probably ran into issues where your pack breaks when a mod updates becaus
 
 **Note that levels themselves use these things called Batch Nodes, these require a spritesheet, so trying to replace those textures will not work.**
 
-There is an option to disable all UI Batch Nodes as well in case you come across any, in your `pack.json` add
-
-```json
-"happy-textures": {
-   "batch-nodes": false
-}
-```
-
 ## Replaceable Textures
 
 There are a few textures that aren't easily replaceable without affecting the base game, and are thus added for manual sprite overrides in Happy Textures.
