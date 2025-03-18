@@ -988,6 +988,7 @@ These events work just as everything else, within them, you can grab children, a
         ]
     }
 }
+```
 
 You can override vanilla events by adding an override bool and setting it to true:
 
@@ -1000,8 +1001,6 @@ You can override vanilla events by adding an override bool and setting it to tru
         }
     }
 }
-```
-
 ```
 
 ## Event Types
