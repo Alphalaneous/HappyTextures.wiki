@@ -989,6 +989,19 @@ These events work just as everything else, within them, you can grab children, a
     }
 }
 
+You can override vanilla events by adding an override bool and setting it to true:
+
+```json
+"event": {
+    "on-activate": {
+        "override": true,
+        "attributes" : {
+           
+        }
+    }
+}
+```
+
 ```
 
 ## Event Types
