@@ -117,6 +117,25 @@ If you wish to make changes under a specific condition, you can use the "if" arr
 }
 ```
 
+If you wish for your changes to be updated on some interval, you can use the schedule object within any node. These also take in an optional "delay" float, which is how many seconds between each interval. A delay of 0 or not including the delay will make it update every frame.
+
+```json
+{
+    "children": {
+        "node": {
+            "example": {
+                "schedule": {
+                    "delay": 1,
+                    "attributes": {
+                        "text": "Players Destroyed: {players_destroyed_stat}"
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 If you wish to add new nodes, you can add "new" to the children object, this contains an array of new nodes you want to add. You must specify a "type" and "id" value to each object. The type is the type of element you want to add, and the ID is the internal name you want to give the node (in case any other packs need to grab your node or you need to reference it in the future). 
 
 ```json
