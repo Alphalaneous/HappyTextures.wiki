@@ -6,11 +6,7 @@ Within a texture pack, add a `ui` folder, this is where any UI modifications wil
 
 To help with the UI process, it is recommended to install the **DevTools** mod on Geode.
 
-~~(Almost) every page on GD has an ID, you will want to create a JSON file with the format `ID.json` inside the ui folder to begin (if an ID contains a forward slash (`/`), replace it with a dollar sign (`$`) in the filename). Within DevTools, you can find this ID by going to the **Tree** tab, clicking on the CCScene dropdown to view the rest of the elements, and looking at IDs of the elements, in quotes, on that scene. For example, `MenuLayer.json` will be found on the main menu, which will be used as an example throughout the rest of this.~~
-
-**NOTICE! Modifying nodes by ID will soon be depreciated. Once the next GD update comes out, I will be removing that feature in favor of modiifying nodes by their class name. This is the name BEFORE the one in quotes in DevTools. For example `ui/cvolton.betterinfo$ExtendedLevelInfo.json` will become `ui/ExtendedLevelInfo.json` and anything in the nodes folder will no longer work and should be placed in the UI folder.**
-
-You can get a Node by it's class name by naming the json the class name. These will go within the "nodes" folder in the ui folder. For example, you can place a `MenuGameLayer.json` file in there to directly modify every MenuGameLayer. Or you can modify every CCMenuItemSpriteExtra with a `CCMenuItemSpriteExtra.json` file. You do not need the namespace, so cocos2d::CCMenu would just be CCMenu for example. The class name is the first part of each row in DevTools.
+You can modify a Node by it's class name by naming the json the class name. For example, you can name a file `MenuGameLayer.json` to directly modify every MenuGameLayer. Or you can modify every CCMenuItemSpriteExtra with a `CCMenuItemSpriteExtra.json` file. You do not need the namespace, so cocos2d::CCMenu would just be CCMenu for example. The class name is the first part of each row in DevTools.
 
 You can expand these elements in DevTools to find what you may want to modify. Example below
 
