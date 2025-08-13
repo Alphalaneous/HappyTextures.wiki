@@ -22,7 +22,7 @@ You can expand these elements in DevTools to find what you may want to modify. E
       ...
 ```
 
-Every node can have `"children"`, there are three ways of accessing them, either with `"node"` to get them by name, `"index"` an array of objects to get them by their index in the node tree and optionally by type, and `"all"` which selects all the children to modify. For example:
+Every node can have `"children"`, there are four ways of accessing them, either with `"node"` to get them by name, `query` to get them by a node query (will explain later), `"index"` an array of objects to get them by their index in the node tree and optionally by type, and `"all"` which selects all the children to modify. For example:
 
 ```json
 {
@@ -30,6 +30,13 @@ Every node can have `"children"`, there are three ways of accessing them, either
         "node": {
             "example-node":{
 
+            }
+        },
+        "query": {
+            "main-menu > play-button": {
+                "attributes": {
+                    "..."
+                }
             }
         },
         "index": [
@@ -47,6 +54,15 @@ Every node can have `"children"`, there are three ways of accessing them, either
     }
 }
 ```
+
+Using query is quite simple, two node IDs/class names separated by a space get the child recursively of the former, while separated by `>` gets the child directly. You can use both node IDs or class names. Node IDs are typed normally and class names are inside of square brackets. You can get a class name child by index by adding `:` after the name and then the index number. For example: `main-menu > [CCMenuItemSpriteExtra:1]` will get the 2nd CCMenuItemSpriteExtra of the main-menu node. 
+
+More examples:
+
+`main-menu [CCMenuItemSpriteExtra]` To get the first CCMenuItemSpriteExtra recursively that is a child of main-menu.
+`[CCNode] > my-node` to get the child "my-node" from the first CCNode.
+`[CCLayer:1] background` to get the "background" node from the 2nd CCLayer.
+`button-menu > play-button > [CCSprite]` to get the first CCSprite of the "play-button" of the "button-menu".
 
 You can also get the parent from a child:
 
@@ -340,7 +356,7 @@ You can also reference the parent of a node. In the following example, the child
 </tr>
 <tr>
 <td> scale </td>
-<td> Set the scale of a node, can either be a number or an object containing x and y scale separately. </td>
+<td> Set the scale of a node, can either be a number, an object containing x and y scale separately, or an object containing "fit" information (explained later) </td>
 <td>
     
 ```json
@@ -889,6 +905,62 @@ You can also reference the parent of a node. In the following example, the child
 </tr>
 
 </table>
+
+## Scale Fit
+
+You can fit nodes within a certain size by scaling with the fit object. This supports fitting by multiple different factors set in the "relative" string:
+
+- screen
+- screen-width
+- screen-height
+- parent
+- parent-width
+- parent-height
+- size (requires a width and/or height within a separate size object within fit)
+
+You can also set a scale multiplier with "multiplier".
+
+Examples:
+
+```json
+"scale": {
+    "fit": {
+        "relative": "screen",
+        "multiplier": 0.9
+    }
+}
+```
+
+```json
+"scale": {
+    "fit": {
+        "relative": "size",
+        "size": {
+            "width": 100,
+            "height": 200
+        }
+    }
+}
+```
+
+```json
+"scale": {
+    "fit": {
+        "relative": "size",
+        "size": {
+            "height": 250
+        }
+    }
+}
+```
+
+```json
+"scale": {
+    "fit": {
+        "relative": "parent"
+    }
+}
+```
 
 ## Button Events
 
