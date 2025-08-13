@@ -1599,6 +1599,7 @@ An example of this is:
 - onMyProfile
 - onOptions
 - onStats
+- onQuit
 
 ### CreatorLayer
 
