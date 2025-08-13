@@ -298,7 +298,7 @@ There are a lot of attributes you can use, and they will be listed at the end of
 
 Setting the Sprite attribute only works if you are selecting a **CCSprite** or a **CCMenuItemSpriteExtra**.
 
-When it comes to using the position attribute, you can change the x and y coordinates, which will place them at those exact coordinates on the screen no matter what, or you can choose a `"relative"` position, which makes x and y modifiy that. A relative position can be something such as `"center"` to place something directly in the center of the screen, or `"top-right"` to place something at the top right of the screen.
+When it comes to using the position attribute, you can change the x and y coordinates, which will place them at those exact coordinates on the screen no matter what, or you can choose a `"relative"` position, which makes x and y modify that. A relative position can be something such as `"center"` to place something directly in the center of the screen, or `"top-right"` to place something at the top right of the screen.
 
 ## Full example of a MenuLayer UI modification
 
