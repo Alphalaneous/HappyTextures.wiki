@@ -70,6 +70,8 @@ More examples:
 
 The children object also lets yopu pass in a "move" array. This lets you move a node using two queries, the first being the node you wish to move, and the second being the parent you wish to have that node have. Queries in this can have an `{id}` string in them, this references the pack ID, as all nodes created by the pack are prefixed with them. You will want to use this when moving a node to a custom node you made. For example, if I have a pack with an ID "happytextures.example", then the string "{id}/epic-button-menu" would evaluate to "happytextures.example/epic-button-menu". Be careful when moving nodes as some mods may depend on a node being within a certain parent, and can crash if there are dynamic changes that happen after the pack has modified the UI.
 
+**It is best practice to use move in the root of a node so that you can easily grab two separate nodes.**
+
 ```json
 {
     "children": {
@@ -126,7 +128,11 @@ Rather than chaining parents to get to the root node, you can just use "root"
 
 ## Transitions
 
-If you wish for your changes to occur after the scene transition has finished, put everything in an `"after-transition"` object in the json. This object will only work for layers that are children of a scene and will not work for separate node modifying. For example: 
+If you wish for your changes to occur after the scene transition has finished, put everything in an `"after-transition"` object in the json. This object will only work for layers that are children of a scene and will not work for separate node modifying. 
+
+**It is best practice to only handle actions within `"after-transition"` and add to do any other modifications normally.**
+
+For example: 
 
 ```json
 {
