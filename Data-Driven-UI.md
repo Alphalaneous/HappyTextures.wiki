@@ -28,7 +28,7 @@ Every node can have `"children"`, there are four ways of accessing them, either 
 {
     "children": {
         "node": {
-            "example-node":{
+            "example-node": {
 
             }
         },
@@ -63,6 +63,26 @@ More examples:
 `[CCNode] > my-node` to get the child "my-node" from the first CCNode.
 `[CCLayer:1] background` to get the "background" node from the 2nd CCLayer.
 `button-menu > play-button > [CCSprite]` to get the first CCSprite of the "play-button" of the "button-menu".
+
+## Moving Nodes
+
+The children object also lets yopu pass in a "move" array. This lets you move a node using two queries, the first being the node you wish to move, and the second being the parent you wish to have that node have. Queries in this can have an `{id}` string in them, this references the pack ID, as all nodes created by the pack are prefixed with them. You will want to use this when moving a node to a custom node you made. For example, if I have a pack with an ID "happytextures.example", then the string "{id}/epic-button-menu" would evaluate to "happytextures.example/epic-button-menu".
+
+```json
+{
+    "children": {
+        "move": [
+            {
+                "node": "bottom-menu > geode.loader/geode-button",
+                "parent": "{id}/epic-button-menu",
+                "attributes": {
+                    "..."
+                }
+            }
+       ]
+    }
+}
+```
 
 You can also get the parent from a child:
 
