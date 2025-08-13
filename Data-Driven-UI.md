@@ -55,7 +55,9 @@ Every node can have `"children"`, there are four ways of accessing them, either 
 }
 ```
 
-Using query is quite simple, two node IDs/class names separated by a space get the child recursively of the former, while separated by `>` gets the child directly. You can use both node IDs or class names. Node IDs are typed normally and class names are inside of square brackets. You can get a class name child by index by adding `:` after the name and then the index number. For example: `main-menu > [CCMenuItemSpriteExtra:1]` will get the 2nd CCMenuItemSpriteExtra of the main-menu node. 
+## Queries
+
+Queries quite simple, two node IDs/class names separated by a space get the child recursively of the former, while separated by `>` gets the child directly. You can use both node IDs or class names. Node IDs are typed normally and class names are inside of square brackets. You can get a class name child by index by adding `:` after the name and then the index number. For example: `main-menu > [CCMenuItemSpriteExtra:1]` will get the 2nd CCMenuItemSpriteExtra of the main-menu node. 
 
 More examples:
 
