@@ -296,7 +296,7 @@ Let's say we want to edit the play button, and scale it to twice it's original s
 
 There are a lot of attributes you can use, and they will be listed at the end of this page. 
 
-Some attributes only work if you are selecting a **CCSprite** or a **CCMenuItemSpriteExtra**. These attributes are `"sprite"` and `"sprite-frame"` which take in any image or a frame of an existing spritesheet. 
+Setting the Sprite attribute only works if you are selecting a **CCSprite** or a **CCMenuItemSpriteExtra**.
 
 When it comes to using the position attribute, you can change the x and y coordinates, which will place them at those exact coordinates on the screen no matter what, or you can choose a `"relative"` position, which makes x and y modifiy that. A relative position can be something such as `"center"` to place something directly in the center of the screen, or `"top-right"` to place something at the top right of the screen.
 
