@@ -84,6 +84,8 @@ The children object also lets yopu pass in a "move" array. This lets you move a 
 }
 ```
 
+## Parent Nodes
+
 You can also get the parent from a child:
 
 ```json
@@ -120,6 +122,8 @@ Rather than chaining parents to get to the root node, you can just use "root"
 }
 ```
 
+## Transitions
+
 If you wish for your changes to occur after the scene transition has finished, put everything in an `"after-transition"` object in the json. This object will only work for layers that are children of a scene and will not work for separate node modifying. For example: 
 
 ```json
@@ -138,6 +142,8 @@ If you wish for your changes to occur after the scene transition has finished, p
 }
 ```
 
+## Conditionals
+
 If you wish to make changes under a specific condition, you can use the "if" array. This can contain a list of different statements, which are denoted by a statement string in every object. These statements are powered by **Rift** and the labels later in these docs. 
 
 ```json
@@ -152,6 +158,8 @@ If you wish to make changes under a specific condition, you can use the "if" arr
     ]
 }
 ```
+
+## Scheduling
 
 If you wish for your changes to be updated on some interval, you can use the schedule object within any node. These also take in an optional "delay" float, which is how many seconds between each interval. A delay of 0 or not including the delay will make it update every frame.
 
@@ -172,6 +180,8 @@ If you wish for your changes to be updated on some interval, you can use the sch
 }
 ```
 
+## Adding Nodes
+
 If you wish to add new nodes, you can add "new" to the children object, this contains an array of new nodes you want to add. You must specify a "type" and "id" value to each object. The type is the type of element you want to add, and the ID is the internal name you want to give the node (in case any other packs need to grab your node or you need to reference it in the future). 
 
 ```json
@@ -191,7 +201,7 @@ If you wish to add new nodes, you can add "new" to the children object, this con
 }
 ```
 
-The available types you can add are "CCSprite", "CCLabelBMFont", "CCMenu", "CCLayerColor", "CCMenuItemSpriteExtra", and "CCScale9Sprite".
+The available types you can add are "CCNode", "CCLayer", "CCLayerColor", "CCSprite", "CCLabelBMFont", "CCMenu", "CCMenuItemSpriteExtra", and "CCScale9Sprite".
 
 Note that "CCMenuItemSpriteExtra" must be a child of a "CCMenu" to be clickable.
 
