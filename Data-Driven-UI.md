@@ -575,6 +575,39 @@ You can also reference the parent of a node. In the following example, the child
 </tr>
 
 <tr>
+<td> cascade-color </td>
+<td> Set whether the node should cascade its color to its children or not </td>
+
+<td>
+
+```json
+"cascade-color": true
+```
+
+</td>
+<td>
+
+</td>
+</tr>
+
+<tr>
+<td> cascade-opacity </td>
+<td> Set whether the node should cascade its opacity to its children or not </td>
+
+<td>
+
+```json
+"cascade-opacity": true
+```
+
+</td>
+<td>
+
+</td>
+</tr>
+
+
+<tr>
 <td> sprite </td>
 <td> Set the sprite of a node (Only works for CCSprite and CCMenuItemSpriteExtra). You can also randomize the sprite with the random object. Randomized sprites can be handled with 2 modes: "load", which always randomizes when the sprite is created; and "session", which only randomizes it for the session. The "session" mode requires an "id" string, which can be anything, to ensure it grabs the right random sprite for the node. You can choose a path where the sprites will be picked from, or an array of sprites, or both of needed. </td>
 <td>
