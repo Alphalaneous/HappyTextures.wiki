@@ -14,3 +14,9 @@ For the loading circle in LevelInfoLayer, you can define an outer, center, inner
 - play_loading_center
 - play_loading_inner
 - play_loading_progress
+
+# Experimental
+
+## Custom Spritesheets
+
+Sometimes you may want to provide a custom spritesheet for the pack to use. Normally these custom sheets will not be loaded by default. Happy Textures will load these if you place them in a `spritesheets` folder within your texture pack root. You must provide a spritesheet as both the .png and .plist in all the qualities your pack supports. Be careful not to name things too ambiguously in the spritesheet as it may clash with other texture packs. In the future I hope to add a more robust way of handling conflicts but for now, since not many people will use spritesheets, this should work.
