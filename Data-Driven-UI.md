@@ -989,6 +989,12 @@ You can fit nodes within a certain size by scaling with the fit object. This sup
 - parent-height
 - size (requires a width and/or height within a separate size object within fit)
 
+There are three modes, fit, fill, and stretch. Fit is the default.
+
+- fit: scales the node to fit the relative area, such that it never is cut off
+- fill: scales the node to always fill the relative area, it will overscale and will cut it off
+- stretch: scales the x and y of the node to always fill
+
 You can also set a scale multiplier with "multiplier".
 
 Examples:
@@ -997,6 +1003,7 @@ Examples:
 "scale": {
     "fit": {
         "relative": "screen",
+        "mode": "fill",
         "multiplier": 0.9
     }
 }
@@ -1006,6 +1013,7 @@ Examples:
 "scale": {
     "fit": {
         "relative": "size",
+        "mode": "stretch",
         "size": {
             "width": 100,
             "height": 200
